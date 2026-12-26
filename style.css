@@ -1,0 +1,109 @@
+body {
+	margin: 0;
+	padding: 0;
+	font-family: Arial;
+	box-sizing: border-box;
+	min-height: 100vh;
+	width: 100%;
+	background: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.3)), url("dino.png");
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+
+  max-width: 500px;
+
+  margin: 0 auto;
+
+  padding: 20px;
+
+  color: red;
+
+}
+
+input, textarea, button {
+
+  width: 100%;
+
+  margin: 10px 0;
+
+  padding: 10px;
+
+  font-size: 16px;
+
+  border-radius: 10px;  
+
+  border: none;
+
+  box-sizing: border-box; 
+}
+
+
+/* Мобільні телефони */
+/* до 768px */
+@media (max-width: 599px) {
+	body {
+		background-color: pink;
+  }
+  h1 {
+  	font-size: 26px;
+  }
+  p {
+  	font-size: 20px;
+   }
+   img {
+   	width: 80%;
+   }
+ }
+
+
+
+
+
+
+
+
+
+
+/* Планшети та малі ноутбуки */
+@media (min-width: 600px) and (max-width: 899px) {
+	body {
+			background-color: yellow;
+	}
+  h1 {
+  	font-size: 32px;
+  }
+  p {
+  	font-size: 26px;
+   }
+   img {
+   	width: 60%;
+   }
+ }
+
+
+
+
+
+
+
+
+	@media (min-width: 900px) {
+		body {
+			background-color: orange;
+  }
+  h1 {
+  	font-size: 46px;
+  }
+  p {
+  	font-size: 32px;
+   }
+   img {
+   	width: 40%;
+   }
+ }
